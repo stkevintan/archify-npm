@@ -1,0 +1,63 @@
+{
+  "name": "@webfuse/archify",
+  "version": "3.3.4",
+  "description": "Slim npm distribution of tt-a1i/archify: zero-dependency JSON-IR diagram renderers and PR pack SVG builder (excludes modules/code-analysis).",
+  "license": "Apache-2.0",
+  "type": "module",
+  "author": "tt-a1i (upstream); packaged by stkevintan",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/stkevintan/archify-npm.git"
+  },
+  "homepage": "https://github.com/stkevintan/archify-npm#readme",
+  "bugs": {
+    "url": "https://github.com/stkevintan/archify-npm/issues"
+  },
+  "upstream": {
+    "repository": "https://github.com/tt-a1i/archify",
+    "version": "3.3.4",
+    "commit": "3dccf81688933b5a019b2487c806ccf2c54e840b"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "archify": "./bin/archify.mjs"
+  },
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs",
+    "./pr": "./pr/index.mjs",
+    "./bin": "./bin/archify.mjs",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.mjs",
+    "assets",
+    "bin",
+    "brand-marks",
+    "delta",
+    "explainer",
+    "locales",
+    "migrations",
+    "pr",
+    "recipes",
+    "references",
+    "renderers",
+    "schemas",
+    "scripts",
+    "story",
+    "LICENSE",
+    "LICENSE-MIT",
+    "NOTICE",
+    "THIRD_PARTY_NOTICES.md",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node test/smoke.test.mjs"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}
