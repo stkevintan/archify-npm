@@ -1,6 +1,6 @@
 {
   "name": "@webfuse/archify",
-  "version": "3.3.4",
+  "version": "3.3.5",
   "description": "Slim npm distribution of tt-a1i/archify: zero-dependency JSON-IR diagram renderers and PR pack SVG builder (excludes modules/code-analysis).",
   "license": "Apache-2.0",
   "type": "module",
